@@ -56,24 +56,5 @@ This project analyzes e-commerce transaction data to understand sales performanc
 
 ---
 
-## 📁 Project Structure
-ecommerce-dashboard/
-│
-├── data/
-│   └── ecommerce_data.csv
-│
-├── notebook/
-│   └── ecommerce_analysis.ipynb
-│
-├── dashboard/
-│   └── ecommerce_dashboard.pbix
-│
-├── images/
-│   ├── overview.png
-│   ├── product_insights.png
-│   ├── customer_payment.png
-│
-├── README.md
-
 ## 👤 Author
 **Suman Raj**
