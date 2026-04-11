@@ -24,12 +24,6 @@ This project analyzes e-commerce transaction data to understand sales performanc
 ### 🔹 Overview
 ![Overview](images/overview.png)
 
-### 🔹 Product Insights
-![Product](images/product_insights.png)
-
-### 🔹 Customer & Payment Insights
-![Customer](images/customer_payment.png)
-
 ---
 
 ## 📈 Key Insights
